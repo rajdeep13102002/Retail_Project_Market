@@ -1,0 +1,16 @@
+product_name,competitor,competitor_price,trend
+Widget A,CompA,17.5,Increasing
+Widget A,CompB,14.15,Stable
+Widget A,CompC,9.2,Increasing
+Widget B,CompA,7.61,Increasing
+Widget B,CompB,21.73,Stable
+Widget B,CompC,15.22,Stable
+Widget C,CompA,21.0,Increasing
+Widget C,CompB,12.2,Stable
+Widget C,CompC,6.09,Increasing
+Widget D,CompA,9.06,Stable
+Widget D,CompB,11.79,Decreasing
+Widget D,CompC,20.79,Increasing
+Widget E,CompA,6.82,Decreasing
+Widget E,CompB,14.48,Increasing
+Widget E,CompC,14.11,Stable
